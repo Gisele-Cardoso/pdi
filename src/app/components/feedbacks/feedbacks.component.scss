@@ -1,0 +1,48 @@
+.page {
+    max-width: 980px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    margin: 6px 0 16px;
+    opacity: .85;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.card {
+    border: 1px solid #dde4f3;
+    border-radius: 16px;
+    padding: 14px;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.pill {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid #adc4fb;
+}
+
+.date {
+    font-size: 12px;
+    opacity: .7;
+}
+
+.text {
+    opacity: .92;
+    line-height: 1.45;
+}
